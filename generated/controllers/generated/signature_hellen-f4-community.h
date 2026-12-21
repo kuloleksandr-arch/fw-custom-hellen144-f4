@@ -3,4 +3,4 @@
 //
 
 #define SIGNATURE_HASH 2142711658
-#define TS_SIGNATURE "rusEFI main.2026.12.20.hellen-f4-community.2142711658"
+#define TS_SIGNATURE "rusEFI main.2026.12.21.hellen-f4-community.2142711658"
